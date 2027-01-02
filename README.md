@@ -13,3 +13,6 @@ and DevOps automation using:
 GitHub webhook integration test
 Jenkins testing
 Jenkins testing 2
+
+Testing automatic Jenkins CI/CD pipeline
+
