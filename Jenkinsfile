@@ -1,4 +1,4 @@
-
+// Testing automatic deployment through GitHub webhook
 pipeline {
     agent any
 
